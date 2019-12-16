@@ -2,6 +2,7 @@ Welcome to the w3af-api-client wiki!
 
 This is an Example of the CI process using w3af API usng Bamboo 
 
+```python
 from __future__ import division
 from w3af_api_client import Connection, Scan, finding
 import time
@@ -81,3 +82,4 @@ for x in range(len(scan.get_findings())):
 
 time.sleep(5)
 scan.cleanup()
+```
